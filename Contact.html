@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Webpage</title>
+    <!-- Add Google Fonts link for Old English style font -->
+    <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Orbitron:wght@700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: 'Elronmonospace';
+            src: url('/Users/maddoxneloms/Downloads/Elronmonospace.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        body {
+            background: #000;
+            color: #39ff14;
+            font-family: 'Elronmonospace', monospace, sans-serif;
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        @keyframes fadeInBg {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        h1 {
+            font-family: 'Monoton', cursive;
+            color: #10e645;
+            font-size: 2.5em;
+            margin-bottom: 0.5em;
+            text-shadow: 2px 2px 8px #fff8, 0 0 2px #0002;
+            animation: bounceIn 1s;
+        }
+        @keyframes bounceIn {
+            0% { transform: scale(0.8); opacity: 0; }
+            60% { transform: scale(1.1); opacity: 1; }
+            100% { transform: scale(1); }
+        }
+        a {
+            color: #0077ff;
+            transition: color 0.3s, transform 0.3s;
+        }
+        a:hover {
+            color: #ff6f61;
+            transform: scale(1.1);
+        }
+        nav ul {
+            display: flex;
+            gap: 1.5em;
+            justify-content: center;
+            padding: 0;
+        }
+        nav li {
+            list-style: none;
+            font-size: 1.2em;
+        }
+        p {
+            font-size: 1.3em;
+            margin-top: 1em;
+        }
+        h1, p, a, li {
+            color: #39ff14;
+            font-family: 'Monoton', cursive;
+            text-align: center;
+            text-shadow: 0 0 8px #39ff14, 0 0 16px #39ff14;
+        }
+        .maddox-deco {
+            position: absolute;
+            color: #39ff14;
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 0;
+            user-select: none;
+        }
+        .font1 { font-family: 'Monoton', cursive; font-size: 3em; }
+        .font2 { font-family: 'Orbitron', sans-serif; font-size: 2.5em; }
+        .font3 { font-family: 'Press Start 2P', cursive; font-size: 2em; }
+    </style>
+</head>
+<body>
+    <h1>Contact Page 📬</h1>
+    <nav>
+        <ul>
+            <li><a href="./Home.html">Home</a></li> 
+              <li><a href="./About.html">About Me</a></li> 
+                <li><a href="./Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <p>You can contact me by phone at (313)-917-8616 or by email at 
+      <a href="https://mail.google.com/mail/?view=cm&to=nathan.neloms@hgs.hiddengeniusproject.org" target="_blank">nathan.neloms@hgs.hiddengeniusproject.org</a>.
+      I am available for any questions or inquiries you may have.
+    </p>
+    <div class="maddox-deco font1" style="top:10%;left:5%;">Maddox</div>
+    <div class="maddox-deco font2" style="top:20%;left:70%;">Maddox</div>
+    <div class="maddox-deco font3" style="top:60%;left:30%;">Maddox</div>
+    <div class="maddox-deco font1" style="top:80%;left:50%;">Maddox</div>
+</body>
+</html>
